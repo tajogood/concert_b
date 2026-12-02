@@ -1,6 +1,6 @@
 {
- "kopis": "ok events=1714 posts=0",
- "tour": "ok events=28 posts=0",
+ "kopis": "ok events=1748 posts=0",
+ "tour": "ok events=38 posts=0",
  "seoul": "skipped: missing secrets: SEOUL_API_KEY",
  "datagokr": "disabled",
  "naver": "skipped: missing secrets: NAVER_CLIENT_ID, NAVER_CLIENT_SECRET",
@@ -10,7 +10,7 @@
  "instagram": "error: 토큰에 연결된 페이지 중 인스타 비즈니스 계정이 연결된 곳이 없습니다 (페이지 1개 확인)",
  "web_board": "disabled",
  "extract": "posts=0 events=0",
- "total": 1659,
- "new": 148,
- "at": "2026-12-02T01:31:03+09:00"
+ "total": 1701,
+ "new": 76,
+ "at": "2026-12-03T06:51:38+09:00"
 }
