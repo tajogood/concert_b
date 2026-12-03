@@ -130,7 +130,7 @@ instagram:
     genres: [축제, 버스킹]
     nearby: {count: 4, radius_m: 15000, content_type: 12}   # 12 = 관광지
   regions: [서울, 경기]             # 공연 게시물 지역. 순서대로 돌아가며 올린다
-  concert_posts_per_slot: 1        # 회차마다 공연 게시물 수: 지역 1곳 × 1개 주
+  concert_posts_per_slot: 0        # 회차마다 공연 게시물 수 (0: 공연 게시 끔, 2026-12-03 중단). 켜면 지역 1곳 × 1개 주
   weeks_ahead: 3                   # 이번 주부터 몇 주 앞까지 올릴지. (주, 지역)마다 한 번만 올리고 순서는 앞으로만 진행
   per_slide_week: 3
   show_posters: true
