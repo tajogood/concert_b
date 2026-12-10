@@ -1,6 +1,6 @@
 {
- "kopis": "ok events=1680 posts=0",
- "tour": "ok events=36 posts=0",
+ "kopis": "ok events=1685 posts=0",
+ "tour": "ok events=38 posts=0",
  "seoul": "skipped: missing secrets: SEOUL_API_KEY",
  "datagokr": "disabled",
  "naver": "skipped: missing secrets: NAVER_CLIENT_ID, NAVER_CLIENT_SECRET",
@@ -10,7 +10,7 @@
  "instagram": "ok events=0 posts=0",
  "web_board": "disabled",
  "extract": "posts=0 events=0",
- "total": 1621,
- "new": 52,
- "at": "2026-12-09T20:49:55+09:00"
+ "total": 1624,
+ "new": 41,
+ "at": "2026-12-10T23:42:22+09:00"
 }
