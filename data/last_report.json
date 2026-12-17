@@ -1,5 +1,5 @@
 {
- "kopis": "ok events=1483 posts=0",
+ "kopis": "ok events=1476 posts=0",
  "tour": "ok events=36 posts=0",
  "seoul": "skipped: missing secrets: SEOUL_API_KEY",
  "datagokr": "disabled",
@@ -10,7 +10,7 @@
  "instagram": "ok events=0 posts=0",
  "web_board": "disabled",
  "extract": "posts=0 events=0",
- "total": 1435,
- "new": 47,
- "at": "2026-12-16T20:52:17+09:00"
+ "total": 1430,
+ "new": 37,
+ "at": "2026-12-17T15:18:34+09:00"
 }
