@@ -1,6 +1,6 @@
 {
- "kopis": "ok events=918 posts=0",
- "tour": "ok events=36 posts=0",
+ "kopis": "error: KOPIS 목록을 하나도 받지 못함",
+ "tour": "error: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B551011/KorService2/searchFestival2?serviceKey=Uz4QWlV9hEF%2BksuE156tnrHd52U15u%2BLfD90dFoh9cjLDjPtyw4gVdGM8LkUhNHFMmmDUR7rDP4QappM9WjoiQ%3D%3D&MobileOS=ETC&MobileApp=onstage&_type=json&eventStartDate=20261230&arrange=A&numOfRows=100&pageNo=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f29dbdbbe00>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))",
  "seoul": "skipped: missing secrets: SEOUL_API_KEY",
  "datagokr": "disabled",
  "naver": "skipped: missing secrets: NAVER_CLIENT_ID, NAVER_CLIENT_SECRET",
@@ -10,7 +10,7 @@
  "instagram": "error: 토큰에 연결된 페이지 중 인스타 비즈니스 계정이 연결된 곳이 없습니다 (페이지 1개 확인)",
  "web_board": "disabled",
  "extract": "posts=0 events=0",
- "total": 914,
- "new": 52,
- "at": "2026-12-29T16:31:51+09:00"
+ "total": 872,
+ "new": 0,
+ "at": "2026-12-30T16:08:34+09:00"
 }
